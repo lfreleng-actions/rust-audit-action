@@ -36,4 +36,4 @@ jobs:
     with:
       languages: 'actions,javascript-typescript'
       # yamllint disable-line rule:line-length
-      harden_runner_allowlist: 'lfreleng-actions//.github/harden-runner/lfreleng-actions/allow_list.txt@6d4a65c5601afd6c2fbe52bda4b0024b132f265d'  # v0.19.0
+      harden_runner_allowlist: 'lfreleng-actions//.github/harden-runner/lfreleng-actions/allow_list.txt@00a7b25f214dc5455fca393c3013eccb83f8452d'  # v0.23.2
