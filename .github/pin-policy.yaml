@@ -1,0 +1,7 @@
+---
+# SPDX-License-Identifier: Apache-2.0
+# SPDX-FileCopyrightText: 2026 The Linux Foundation
+
+minimums:
+  # The release the upload step was verified against.
+  actions/upload-artifact: v7.0.2
