@@ -173,7 +173,7 @@ runs:
     - name: "Install audit tools"
       id: install
       # yamllint disable-line rule:line-length
-      uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a  # v2.90.12
+      uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347  # v2.90.17
       continue-on-error: true
       with:
         tool: ${{ steps.check.outputs.tools }}
